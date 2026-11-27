@@ -1,0 +1,20 @@
+# Keep developer-only licensing material out of a public repository.
+developer_only/
+*active_codes*.txt
+*Activation_Codes*.txt
+*signing_private*.pem
+*private*.pem
+*.key
+*.p12
+*.pfx
+YouTube_Download_Manager_Developer_Kit.zip
+
+# Build artifacts and local data.
+__pycache__/
+*.py[cod]
+dist/
+build/
+*.spec
+*.log
+.venv/
+venv/
